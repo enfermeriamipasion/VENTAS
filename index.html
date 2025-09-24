@@ -3,38 +3,199 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>CuidaVida - Servicios de Enfermería</title>
+  <title>Enfermeria mi pasion</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet" />
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
   <style>
-    body {
-      font-family: Arial, sans-serif;
+    :root {
+      --primary: #006d77;
+      --secondary: #83c5be;
+      --accent: #edf6f9;
+      --dark: #023047;
+    }
+
+    * {
       margin: 0;
-      background-color: #f9f9f9;
-      color: #333;
+      padding: 0;
+      box-sizing: border-box;
     }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--accent);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
     header {
-      background-color: #006d77;
+      background-color: var(--primary);
       color: white;
-      padding: 20px;
       text-align: center;
+      padding: 40px 20px;
     }
+
     nav {
-      background-color: #004d4d;
+      background-color: var(--dark);
       display: flex;
       justify-content: center;
-      gap: 20px;
-      padding: 10px;
+      flex-wrap: wrap;
+      gap: 15px;
+      padding: 10px 0;
     }
+
     nav a {
       color: white;
       text-decoration: none;
       font-weight: bold;
+      padding: 10px;
+      transition: 0.3s;
     }
+
+    nav a:hover {
+      background-color: var(--secondary);
+      border-radius: 5px;
+    }
+
     section {
-      padding: 40px 20px;
-      max-width: 1000px;
+      max-width: 1100px;
       margin: auto;
+      padding: 40px 20px;
     }
+
     h2 {
-      color: #006d77;
+      color: var(--primary);
+      margin-bottom: 20px;
+      border-left: 5px solid var(--secondary);
+      padding-left: 10px;
     }
-    .servicios, .pr
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 15px;
+      background-color: var(--primary);
+      color: white;
+      padding: 10px 20px;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background-color: var(--dark);
+    }
+
+    footer {
+      background-color: var(--primary);
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .contacto p {
+      margin: 10px 0;
+    }
+
+    .icon {
+      margin-right: 10px;
+      color: var(--primary);
+    }
+
+    @media (max-width: 600px) {
+      nav {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Enfermeria mi pasion</h1>
+    <p>Cuida tu vida<p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#productos">Productos</a>
+    <a href="#nosotros">Nosotros</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio">
+    <h2>Bienvenido a CuidaVida</h2>
+    <p>
+      Somos una empresa de enfermería que brinda atención profesional, cálida y segura directamente en tu hogar. Cuidamos con empatía, responsabilidad y compromiso.
+    </p>
+    <a href="#contacto" class="btn"><i class="fas fa-phone-alt"></i> Solicitar atención</a>
+  </section>
+
+  <section id="servicios">
+    <h2>Servicios de Enfermería</h2>
+    <div class="grid">
+      <div class="card">✅ Control de signos vitales</div>
+      <div class="card">✅ Curación de heridas</div>
+      <div class="card">✅ Administración de medicamentos</div>
+      <div class="card">✅ Cuidados postoperatorios</div>
+      <div class="card">✅ Cuidados paliativos</div>
+      <div class="card">✅ Teleenfermería</div>
+    </div>
+  </section>
+
+  <section id="productos">
+    <h2>Venta de Insumos Médicos</h2>
+    <div class="grid">
+      <div class="card">🛏️ Camas clínicas (venta y alquiler)</div>
+      <div class="card">🩼 Sillas de ruedas y andadores</div>
+      <div class="card">💉 Termómetros, oxímetros, tensiómetros</div>
+      <div class="card">🩹 Kits de curaciones y primeros auxilios</div>
+      <div class="card">🧴 Alcohol, guantes, gasas, apósitos</div>
+    </div>
+  </section>
+
+  <section id="nosotros">
+    <h2>¿Quiénes somos?</h2>
+    <p>
+      En CuidaVida contamos con un equipo de profesionales de enfermería altamente capacitados y matriculados. Nuestro objetivo es brindar un servicio de calidad que prioriza el bienestar físico y emocional de cada paciente, con calidez humana y atención personalizada.
+    </p>
+  </section>
+
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <p><i class="fas fa-map-marker-alt icon"></i> Zona de atención: [Tu ciudad o región]</p>
+    <p><i class="fas fa-phone icon"></i> Teléfono / WhatsApp: <a href="tel:+000000000">000-000-000</a></p>
+    <p><i class="fas fa-envelope icon"></i> Email: <a href="mailto:info@cuidadavida.com">info@cuidadavida.com</a></p>
+    <p><i class="fas fa-globe icon"></i> Redes sociales: 
+      <a href="#">Facebook</a> | 
+      <a href="#">Instagram</a> | 
+      <a href="#">WhatsApp</a>
+    </p>
+    <a class="btn" href="https://wa.me/00000000000" target="_blank">
+      <i class="fab fa-whatsapp"></i> Enviar mensaje por WhatsApp
+    </a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 CuidaVida. Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
